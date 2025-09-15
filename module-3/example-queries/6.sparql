@@ -1,0 +1,9 @@
+PREFIX dbo: <http://dbpedia.org/ontology/>
+PREFIX dbr: <http://dbpedia.org/resource/>
+
+DESCRIBE ?university
+WHERE {
+  ?university a dbo:University ;
+              dbo:state dbr:Karnataka .
+}
+LIMIT 1

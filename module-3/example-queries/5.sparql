@@ -1,0 +1,15 @@
+PREFIX dbo: <http://dbpedia.org/ontology/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+CONSTRUCT {
+  ?university a dbo:University ;
+              rdfs:label ?name ;
+              dbo:state <http://dbpedia.org/resource/Karnataka> .
+}
+WHERE {
+  ?university a dbo:University ;
+              dbo:state <http://dbpedia.org/resource/Karnataka> ;
+              rdfs:label ?name .
+  FILTER (lang(?name) = "en")
+}
+LIMIT 5

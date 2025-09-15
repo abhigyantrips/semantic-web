@@ -1,0 +1,7 @@
+PREFIX dbo: <http://dbpedia.org/ontology/>
+
+SELECT ?city ?population
+WHERE {
+	?city a dbo:City ;
+		dbo:populationTotal ?population .
+}

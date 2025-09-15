@@ -1,0 +1,10 @@
+{
+	"@context": {
+		"foaf": "http://xmlns.com/foaf/0.1/"
+	},
+	"@id": "http://example.com/Alice",
+	"foaf:name": "Alice",
+	"foaf:knows": {
+		"@id": "http://example.com/Bob"
+	}
+}

@@ -1,0 +1,13 @@
+PREFIX foaf: <http://cmlns.com/foaf/0.1/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+
+SELECT ?name ?birthDate
+WHERE {
+	?person foaf:name ?name .
+	?person dbo:birthDate ?birthDate .
+	FILTER (
+		?birthDate < "2000-01-01"^^xsd:date
+	)
+}
+ORDER BY ?name
+LIMIT 10

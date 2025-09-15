@@ -1,0 +1,16 @@
+<?xml version ="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE note [
+	<!ELEMENT note (to, from, heading, body)>
+	<!ELEMENT to (#PCDATA)>
+	<!ELEMENT from (#PCDATA)>
+	<!ELEMENT heading (#PCDATA)>
+	<!ELEMENT body (#PCDATA)>
+]>
+
+<note>
+	<to>Bob</to>
+	<from>Alice</from>
+	<heading>Is XSD Better?</heading>
+	<body>My man define a schema for your shi.</body>
+</note>

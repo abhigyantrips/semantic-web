@@ -1,0 +1,28 @@
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ex:   <http://example.org/> .
+
+# Define classes
+ex:Person a rdfs:Class .
+ex:Student a rdfs:Class ;
+    rdfs:subClassOf ex:Person .
+
+# Define properties
+ex:hasName a rdf:Property ;
+    rdfs:domain ex:Person ;
+    rdfs:range rdfs:Literal .
+
+ex:studiesAt a rdf:Property ;
+    rdfs:domain ex:Student ;
+    rdfs:range ex:University .
+
+# Define another class
+ex:University a rdfs:Class .
+
+# Create individuals
+ex:Alice a ex:Student ;
+    ex:hasName "Alice" ;
+    ex:studiesAt ex:MIT .
+
+ex:MIT a ex:University ;
+    rdfs:label “MIT" .

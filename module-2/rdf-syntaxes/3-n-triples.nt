@@ -1,0 +1,4 @@
+<http://example.com/Bob> <http://xmlns.com/foaf/0.1/name> "Bob" .
+<http://example.com/Bob> <http://xmlns.com/foaf/0.1/mbox> <mailto:bob@example.com> .
+<http://example.com/Bob> <http://xmlns.com/foaf/0.1/age> "32"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/Bob> <http://xmlns.com/foaf/0.1/knows> <http://example.com/Charlie> .
